@@ -1,0 +1,48 @@
+##
+## Ideen, Gedanken und Ablauf zu Folge: 
+##
+
+- Titel: Minecraft Datapack Tutorial #079 - Quick-Actions - Action
+
+## Ziele der Folge:
+
+- Quick Actions
+
+
+
+##
+## ============================================================================================================================================
+##
+
+## Inhalte:
+
+## Schritte
+- 
+
+
+- Aufpassen Autotest wird erst einmal im Freien Programmieren erweitert
+
+
+## Neue Datapack Struktur:
+
+# Datapack Strucktur:
+# (+) = Neu
+# (>) = Bearbeiten
+# (-) = Entfernen
+# (*) = Alt/Vorhanden
+* Main
+    * data
+        * minecraft
+            * tags
+                * dialog
+                    + quick_action.json
+        * character
+            * dialog
+                charakter_werte.json
+        * base
+            * dialog
+                quick_action_menu.json
+
+
+
+
