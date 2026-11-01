@@ -2,13 +2,11 @@
 ## Ideen, Gedanken und Ablauf zu Folge: 
 ##
 
-- Titel: Minecraft Datapack Tutorial #077 - 
+- Titel: Minecraft Datapack Tutorial #078 - Quick-Actions
 
 ## Ziele der Folge:
 
-- give / loot Item (Charakterwerte)
-- tick.json
-- execute / scoreboard
+- Quick Actions
 
 
 
@@ -19,11 +17,13 @@
 ## Inhalte:
 
 ## Schritte
-- dialog0_dorfwaechter trigger set auf 5
-- tick.json erklären
-- action5 erstellen
-- trigger_action erweiter
-- im Dialog: "NO" um action erweitern -> trigger set 0 (Schon erledigt in Folge 076)
+- Vorstellen der Quick Actions über eine Welt, zb. ServerWelt oder Mobile Ender Chest
+- Wiki > Quick Action
+- Was ist Json -> Wiki
+- quick_action.json erstellen
+- Was passiert, bei einem 2. Dialog aufruf in minecraft/tags/dialog/quick_actions.json
+- in Base / dialog > Quick_action menu bauen
+
 
 
 - Aufpassen Autotest wird erst einmal im Freien Programmieren erweitert
@@ -38,25 +38,17 @@
 # (*) = Alt/Vorhanden
 * Main
     * data
-        * quests_dorf1
-            * function
-                * dialoge
-                    * dorfwaechter
-                        > dialog0_dorfwaechter.mcfuntion
-                * trigger
-                    > trigger_action.mcfunction
-                * wachter
-                    + actions
-                        + action5_waechter.mcfunction
+        * minecraft
+            * tags
+                * dialog
+                    + quick_action.json
+        * character
+            * dialog
+                charakter_werte.json
+        * base
+            * dialog
+                quick_action_menu.json
 
-
-
-* Test
-    * data
-        * test
-            * function
-                * panda_village
-                    * dialogs
 
 
 
