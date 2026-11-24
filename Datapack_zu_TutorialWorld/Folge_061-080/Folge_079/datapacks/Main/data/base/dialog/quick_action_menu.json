@@ -1,0 +1,13 @@
+{
+    "type": "minecraft:multi_action",
+    "title": "Menü",
+    "actions": [
+        {
+            "label": "Charakterwerte", 
+            "action": {
+                "type": "minecraft:run_command",
+                "command": "trigger Global_Variables set 1"
+            }
+        }
+    ]
+}
