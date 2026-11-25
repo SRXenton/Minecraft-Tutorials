@@ -1,0 +1,40 @@
+##
+## Ideen, Gedanken und Ablauf zu Folge: 
+##
+
+- Titel: Minecraft Datapack Tutorial #080 - 
+
+## Ziele der Folge:
+
+- 
+
+
+
+##
+## ============================================================================================================================================
+##
+
+## Inhalte:
+
+## Schritte
+- 
+
+
+
+
+## Neue Datapack Struktur:
+
+# Datapack Strucktur:
+# (+) = Neu
+# (>) = Bearbeiten
+# (-) = Entfernen
+# (*) = Alt/Vorhanden
+* Main
+    * data
+        * character
+            * function
+                * misc
+                    + character_values_cut.mcfcuntion
+                    > get_uuid.mcfcuntion
+
+
