@@ -1,0 +1,62 @@
+##
+## Beschreibung zur Folge: 
+##
+
+- Titel: MC Datapack Tutorial #078 - Quick_action, was ist es und wie erstellt man es
+
+
+- Video: https://youtu.be/_tc9PgD01W0
+
+## Ziele der Folge:
+
+- Quick Action erklärt
+
+
+
+##
+## ============================================================================================================================================
+##
+
+## Links:
+
+Minecraft Wiki:
+- https://de.minecraft.wiki/
+
+
+## Neue Datapack Struktur:
+
+# Datapack Strucktur:
+# (+) = Neu
+# (>) = Bearbeiten
+# (-) = Entfernen
+# (*) = Alt/Vorhanden
+* Main
+    * data
+        * minecraft
+            * tags
+                * dialog
+                    + quick_actions.json
+        * base
+            + dialog
+                + quick_action_menu.json
+
+
+### Files: (Kommenrtare entfernt)
+## quick_actions.json 
+{
+    "replace": false,
+    "values": [
+        "base:quick_action_menu"
+    ]
+}
+
+## quick_action_menu.json 
+{
+    "type": "minecraft:multi_action",
+    "title": "Menü",
+    "actions": [
+        {
+            "label": "Charakterwerte"
+        }
+    ]
+}

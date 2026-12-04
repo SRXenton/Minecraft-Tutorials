@@ -1,0 +1,54 @@
+##
+## Ideen, Gedanken und Ablauf zu Folge: 
+##
+
+- Titel: Minecraft Datapack Tutorial #078 - Quick-Actions
+
+## Ziele der Folge:
+
+- Quick Actions
+
+
+
+##
+## ============================================================================================================================================
+##
+
+## Inhalte:
+
+## Schritte
+- Vorstellen der Quick Actions über eine Welt, zb. ServerWelt oder Mobile Ender Chest
+- Wiki > Quick Action
+- Was ist Json -> Wiki
+- quick_action.json erstellen
+- Was passiert, bei einem 2. Dialog aufruf in minecraft/tags/dialog/quick_actions.json
+- in Base / dialog > Quick_action menu bauen
+
+
+
+- Aufpassen Autotest wird erst einmal im Freien Programmieren erweitert
+
+
+## Neue Datapack Struktur:
+
+# Datapack Strucktur:
+# (+) = Neu
+# (>) = Bearbeiten
+# (-) = Entfernen
+# (*) = Alt/Vorhanden
+* Main
+    * data
+        * minecraft
+            * tags
+                * dialog
+                    + quick_action.json
+        * character
+            * dialog
+                charakter_werte.json
+        * base
+            * dialog
+                quick_action_menu.json
+
+
+
+

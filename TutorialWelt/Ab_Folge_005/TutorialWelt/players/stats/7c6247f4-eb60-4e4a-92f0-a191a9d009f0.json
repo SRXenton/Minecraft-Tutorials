@@ -1,9 +1,32 @@
 {
   "stats": {
-    "minecraft:killed": {
-      "minecraft:zombie": 5,
-      "minecraft:pillager": 46,
-      "minecraft:zombie_villager": 7
+    "minecraft:custom": {
+      "minecraft:time_since_rest": 910635,
+      "minecraft:talked_to_villager": 1059,
+      "minecraft:leave_game": 156,
+      "minecraft:damage_taken": 830,
+      "minecraft:mob_kills": 58,
+      "minecraft:boat_one_cm": 116,
+      "minecraft:time_since_death": 910608,
+      "minecraft:interact_with_brewingstand": 1,
+      "minecraft:sleep_in_bed": 8,
+      "minecraft:total_world_time": 6462576,
+      "minecraft:crouch_one_cm": 26936,
+      "minecraft:deaths": 31,
+      "minecraft:climb_one_cm": 10031,
+      "minecraft:walk_one_cm": 2093361,
+      "minecraft:walk_under_water_one_cm": 816,
+      "minecraft:damage_dealt": 1486,
+      "minecraft:play_time": 5199621,
+      "minecraft:jump": 1138,
+      "minecraft:drop": 393,
+      "minecraft:open_barrel": 3,
+      "minecraft:sprint_one_cm": 360565,
+      "minecraft:open_chest": 22,
+      "minecraft:fall_one_cm": 10623,
+      "minecraft:fly_one_cm": 6948892,
+      "minecraft:walk_on_water_one_cm": 98,
+      "minecraft:sneak_time": 40707
     },
     "minecraft:used": {
       "minecraft:oxidized_copper_bulb": 10,
@@ -171,6 +194,11 @@
       "minecraft:spruce_door": 1,
       "minecraft:barrel": 1
     },
+    "minecraft:killed": {
+      "minecraft:zombie": 5,
+      "minecraft:pillager": 46,
+      "minecraft:zombie_villager": 7
+    },
     "minecraft:dropped": {
       "minecraft:oak_leaves": 1,
       "minecraft:stripped_spruce_log": 1,
@@ -274,34 +302,6 @@
       "minecraft:brown_carpet": 1,
       "minecraft:light_gray_dye": 1,
       "minecraft:stripped_oak_log": 1
-    },
-    "minecraft:custom": {
-      "minecraft:time_since_rest": 900323,
-      "minecraft:talked_to_villager": 1059,
-      "minecraft:leave_game": 150,
-      "minecraft:damage_taken": 830,
-      "minecraft:mob_kills": 58,
-      "minecraft:boat_one_cm": 116,
-      "minecraft:time_since_death": 900296,
-      "minecraft:interact_with_brewingstand": 1,
-      "minecraft:sleep_in_bed": 8,
-      "minecraft:total_world_time": 6437234,
-      "minecraft:crouch_one_cm": 26936,
-      "minecraft:deaths": 31,
-      "minecraft:climb_one_cm": 10031,
-      "minecraft:walk_one_cm": 2093361,
-      "minecraft:walk_under_water_one_cm": 816,
-      "minecraft:damage_dealt": 1486,
-      "minecraft:play_time": 5189309,
-      "minecraft:jump": 1137,
-      "minecraft:drop": 393,
-      "minecraft:open_barrel": 3,
-      "minecraft:sprint_one_cm": 360565,
-      "minecraft:open_chest": 22,
-      "minecraft:fall_one_cm": 10623,
-      "minecraft:fly_one_cm": 6948892,
-      "minecraft:walk_on_water_one_cm": 98,
-      "minecraft:sneak_time": 40707
     }
   },
   "DataVersion": 5023
