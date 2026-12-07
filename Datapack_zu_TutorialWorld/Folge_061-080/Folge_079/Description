@@ -1,0 +1,71 @@
+##
+## Beschreibung zur Folge: 
+##
+
+- Titel: MC Datapack Tutorial #079 - Quick_actions Dialogen was steuern, Stichwort Trigger
+
+- Video: 
+
+## Ziele der Folge:
+
+- Aus dem Quick Action Dialog, Funktionen Steuern und nicht nur Dialoge
+
+
+##
+## ============================================================================================================================================
+##
+
+## Links:
+
+Minecraft Wiki:
+- https://de.minecraft.wiki/
+
+
+## Neue Datapack Struktur:
+
+# Datapack Strucktur:
+# (+) = Neu
+# (>) = Bearbeiten
+# (-) = Entfernen
+# (*) = Alt/Vorhanden
+* Main
+    * data
+        * minecraft
+            * tags
+                * function
+                    > tick.json
+        * base
+            * function
+                > quick_action_switch.mcfunction
+                > test.mcfunction
+
+
+test.mcfunction
+
+### Files: (Kommenrtare entfernt)
+## tick.json 
+{
+    "replace": false,
+    "values": [
+        "respawn:tick/switch",
+        "base:remove_villager_trading",
+        "base:quick_action_switch",
+        "teleport:entities/entity_control",
+        "weather:control_switch_weather",
+        "quests_dorf1:trigger/trigger_action",
+        "combat:tick/tick_switch_combat",
+        "character:ticks/tick_character_switch"
+    ]
+}
+
+## quick_action_switch.mcfunction 
+scoreboard players enable @a Global_Variables
+
+execute as @a[scores={Global_Variables=1}] run function base:test
+
+
+## test.mcfunction 
+
+tell @a hello Data pack!
+
+scoreboard players set @s Global_Variables 0
