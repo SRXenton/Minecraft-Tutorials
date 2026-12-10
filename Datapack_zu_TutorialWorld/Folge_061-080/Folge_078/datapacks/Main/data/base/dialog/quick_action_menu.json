@@ -1,0 +1,9 @@
+{
+    "type": "minecraft:multi_action",
+    "title": "Menü",
+    "actions": [
+        {
+            "label": "Charakterwerte"
+        }
+    ]
+}
