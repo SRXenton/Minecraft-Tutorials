@@ -1,12 +1,20 @@
 {
     "type": "minecraft:multi_action",
     "title": "Menü",
+    "columns": 1,
     "actions": [
         {
             "label": "Charakterwerte", 
             "action": {
                 "type": "minecraft:run_command",
                 "command": "trigger Global_Variables set 1"
+            }
+        },
+        {
+            "label": "Geldbeutel", 
+            "action": {
+                "type": "minecraft:run_command",
+                "command": "trigger Global_Variables set 2"
             }
         }
     ]
