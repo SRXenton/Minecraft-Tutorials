@@ -2,13 +2,12 @@
 ## Ideen, Gedanken und Ablauf zu Folge: 
 ##
 
-- Titel: Minecraft Datapack Tutorial #080 - 
+- Titel: Minecraft Datapack Tutorial #080 - Vorhandene Dialog mit trigger aufrufen
 
 ## Ziele der Folge:
 
-- 
-
-
+- Charakter Werte anzeigen lassen über Quick Action
+- Alte Funktion darf nicht eingeschrängt sein 
 
 ##
 ## ============================================================================================================================================
@@ -17,10 +16,16 @@
 ## Inhalte:
 
 ## Schritte
-- 
+- Sollzustand vorstellen
+- Ist zustand quick_action_switch.mcfunction
+- Ermitteln wie Charakterwerte aufgerufen werden.
+- function character:misc/get_uuid einbinden
+- file für Scoreboard rücksetzten aus der test.mcfunction erstellen
+- Darauf eingehen weshalb das Scoreboard nicht in quick_action_switch zurück gesetzt wird
 
-
-
+- Geldbeutel anzeigen -> nein, weshalb sieht man in der detect_click_wallet.mcfunction
+- Geldbeutel im Quick_action_menu anfangen und den Test aufrufen
+- Quick_action_menu Buttons untereinander
 
 ## Neue Datapack Struktur:
 
@@ -31,10 +36,10 @@
 # (*) = Alt/Vorhanden
 * Main
     * data
-        * character
+        * base
             * function
-                * misc
-                    + character_values_cut.mcfcuntion
-                    > get_uuid.mcfcuntion
+                > quick_action_switch.mcfunction
+                + call_charakter_values.mcfunction
+
 
 
