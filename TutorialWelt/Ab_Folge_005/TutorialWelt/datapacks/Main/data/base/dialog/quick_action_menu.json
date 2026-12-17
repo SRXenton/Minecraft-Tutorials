@@ -1,21 +1,43 @@
 {
-    "type": "minecraft:multi_action",
+    "type": "minecraft:notice",
     "title": "Menü",
-    "columns": 1,
-    "actions": [
+    "body": [
         {
-            "label": "Charakterwerte", 
-            "action": {
-                "type": "minecraft:run_command",
-                "command": "trigger Global_Variables set 1"
-            }
+            "type": "minecraft:plain_message",
+            "contents": [
+                "Charakterwerte ",
+                {
+                    "atlas": "items",
+                    "sprite": "item/totem_of_undying"
+                },
+                " [",
+                {
+                    "text":"Öffnen",
+                    "color": "green",
+                    "click_event": {
+                        "action":"run_command",
+                        "command": "trigger Global_Variables set 1"
+                    }
+                },
+                "]"
+            ]
         },
         {
-            "label": "Geldbeutel", 
-            "action": {
-                "type": "minecraft:run_command",
-                "command": "trigger Global_Variables set 2"
-            }
+            "type": "minecraft:plain_message",
+            "contents": [
+                "Geldbeutel ",
+                {
+                    "atlas": "items",
+                    "sprite": "item/bundle"
+                },
+                {
+                    "text":" [Öffnen]",
+                    "click_event": {
+                        "action":"run_command",
+                        "command": "trigger Global_Variables set 2"
+                    }
+                }
+            ]
         }
     ]
 }
