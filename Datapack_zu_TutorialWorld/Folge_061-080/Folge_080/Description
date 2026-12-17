@@ -1,0 +1,79 @@
+##
+## Beschreibung zur Folge: 
+##
+
+- Titel: MC Datapack Tutorial #080 - Quick_actions - Charakterwerte anzeigen lassen
+
+
+- Video: https://youtu.be/PtZuJTmwHdc
+
+## Ziele der Folge: 
+- Aus dem Quick Action Dialog, die Charakterwerte anzeigen lassen
+- Weiteren Button hinzufügen
+
+
+
+##
+## ============================================================================================================================================
+##
+
+## Links:
+
+Minecraft Wiki:
+- https://de.minecraft.wiki/
+
+
+## Neue Datapack Struktur:
+
+# Datapack Strucktur:
+# (+) = Neu
+# (>) = Bearbeiten
+# (-) = Entfernen
+# (*) = Alt/Vorhanden
+* Main
+    * data
+        * base
+            * dialog
+                > quick_action_menu.json
+            * function
+                > quick_action_switch.mcfunction
+                + call_charakter_values.mcfunction
+
+
+
+### Files: (Kommenrtare entfernt)
+## quick_action_menu.json 
+{
+    "type": "minecraft:multi_action",
+    "title": "Menü",
+    "columns": 1,
+    "actions": [
+        {
+            "label": "Charakterwerte", 
+            "action": {
+                "type": "minecraft:run_command",
+                "command": "trigger Global_Variables set 1"
+            }
+        },
+        {
+            "label": "Geldbeutel", 
+            "action": {
+                "type": "minecraft:run_command",
+                "command": "trigger Global_Variables set 2"
+            }
+        }
+    ]
+}
+
+## quick_action_switch.mcfunction 
+scoreboard players enable @a Global_Variables
+
+execute as @a[scores={Global_Variables=1}] run function base:call_charakter_values
+execute as @a[scores={Global_Variables=2}] run function base:test
+
+
+## call_charakter_values.mcfunction 
+function character:misc/get_uuid with entity @s
+
+scoreboard players set @s Global_Variables 0
+
