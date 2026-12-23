@@ -1,0 +1,40 @@
+##
+## Ideen, Gedanken und Ablauf zu Folge: 
+##
+
+- Titel: Minecraft Datapack Tutorial #081 - Geldbeutel über Quick Action Menu anzeigen lassen
+
+## Ziele der Folge:
+
+- 
+
+
+
+##
+## ============================================================================================================================================
+##
+
+## Inhalte:
+
+## Schritte
+- Sollzustand zeigen
+- Auf den Istzustand eingehen und wieso es nicht so wie bei den Charakterwerten geht
+- Call_Wallet erstellen, mit Scoreboard reset und Dialog mit Kopie des Textes aus detect_click_wallet
+- Zeigen das man keine Scoreboardwerte im Dialog anzeigen lassen kann
+- Seperates Dialog file bauen und werte mittels Marco übergeben
+
+
+## Neue Datapack Struktur:
+
+# Datapack Strucktur:
+# (+) = Neu
+# (>) = Bearbeiten
+# (-) = Entfernen
+# (*) = Alt/Vorhanden
+* Main
+    * data
+        * character
+            * function
+                + call_wallet.mcfunction
+                + dialog_wallet.mcfunction
+
