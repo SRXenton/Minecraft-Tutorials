@@ -1,0 +1,83 @@
+##
+## Beschreibung zur Folge: 
+##
+
+- Titel: MC Datapack Tutorial #082 - Quick_actions - Click_event statt Multi-Action
+
+- Video: https://youtu.be/YaqoPseX8zk
+
+## Ziele der Folge:
+
+- In dem Quick Action Dialog, Den Text mit Click Event austatten und Multi-Action entfernen
+
+
+##
+## ============================================================================================================================================
+##
+
+## Links:
+
+Minecraft Wiki:
+- https://de.minecraft.wiki/
+
+
+## Neue Datapack Struktur:
+
+# Datapack Strucktur:
+# (+) = Neu
+# (>) = Bearbeiten
+# (-) = Entfernen
+# (*) = Alt/Vorhanden
+* Main
+    * data
+        * base
+            * dialog
+                > quick_action_menu.json
+
+
+### Files: (Kommenrtare entfernt)
+## quick_action_menu.json 
+{
+    "type": "minecraft:notice",
+    "title": "Menü",
+    "body": [
+        {
+            "type": "minecraft:plain_message",
+            "contents": [
+                "Charakterwerte ",
+                {
+                    "atlas": "items",
+                    "sprite": "item/totem_of_undying"
+                },
+                " [",
+                {
+                    "text":"Öffnen",
+                    "color": "green",
+                    "click_event": {
+                        "action":"run_command",
+                        "command": "trigger Global_Variables set 1"
+                    }
+                },
+                "]"
+            ]
+        },
+        {
+            "type": "minecraft:plain_message",
+            "contents": [
+                "Geldbeutel ",
+                {
+                    "atlas": "items",
+                    "sprite": "item/bundle"
+                },
+                {
+                    "text":" [Öffnen]",
+                    "click_event": {
+                        "action":"run_command",
+                        "command": "trigger Global_Variables set 2"
+                    }
+                }
+            ]
+        }
+    ]
+}
+
