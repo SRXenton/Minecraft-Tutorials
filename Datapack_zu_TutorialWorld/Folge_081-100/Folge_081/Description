@@ -1,0 +1,72 @@
+##
+## Beschreibung zur Folge: 
+##
+
+- Titel: MC Datapack Tutorial #081 - Quick_actions - Geldbeutel anzeigen - Dialog Show erstellen
+
+
+- Video: https://youtu.be/tgfF7WfDOvE
+
+## Ziele der Folge:
+
+- Aus dem Quick Action Dialog, den Geldbeutel anzeigen lassen
+
+
+##
+## ============================================================================================================================================
+##
+
+## Links:
+
+Minecraft Wiki:
+- https://de.minecraft.wiki/
+
+
+## Neue Datapack Struktur:
+
+# Datapack Strucktur:
+# (+) = Neu
+# (>) = Bearbeiten
+# (-) = Entfernen
+# (*) = Alt/Vorhanden
+* Main
+    * data
+        * base
+            * function
+                + dialog_wallet.mcfunction
+                + call_dialog_wallet.mcfunction
+
+
+
+
+### Files: (Kommenrtare entfernt)
+## dialog_wallet.mcfunction 
+$dialog show @s {\
+    type:"minecraft:notice",\
+    "title": { "bold":true,"color":"gold","text":"Geldbeutel:"},\
+    body:[\
+        {\
+            type:"minecraft:plain_message",\
+            contents:[\
+                { "color":"gold","bold":false,"text":"Taler: "},\
+                { "bold":false,"color":"yellow","text":"$(taler)"},\
+            ]\
+        },\
+        {\
+            type:"minecraft:plain_message",\
+            contents:[\
+                { "color":"gold","bold":false,"text":"Groschen: "},\
+                { "bold":false,"color":"yellow","text":"$(groschen)"},\
+            ]\
+        }\
+    ]\
+}
+
+## call_dialog_wallet.mcfunction 
+
+execute store result storage e_s__vendor:data data.temp.taler int 1 run scoreboard players get @s Currency_Taler
+execute store result storage e_s__vendor:data data.temp.groschen int 1 run scoreboard players get @s Currency_Groschen
+
+function base:dialog_wallet with storage e_s__vendor:data data.temp
+
+scoreboard players set @s Global_Variables 0
