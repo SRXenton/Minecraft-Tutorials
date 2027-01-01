@@ -1,0 +1,43 @@
+## Der Clone Command
+## Code example for my Youtube tutorial videos
+## Video: https://youtu.be/RvXB1vyNKAA
+
+
+## Einzelner Block
+/clone 1250 4 1726 1250 4 1726 1246 4 1726
+
+## 2D Bereich
+/clone 1250 4 1730 1252 4 1732 1246 4 1730
+
+## 3D Bereich
+/clone 1252 6 1735 1250 4 1737 1246 4 1735
+
+## Target / Zielposition
+/clone 1250 6 1740 1252 4 1742 1246 4 1740
+
+## Formen
+/clone 1250 4 1745 1252 4 1747 1246 4 1745
+
+## replace / normal
+/clone 1252 4 1750 1250 4 1752 1246 4 1750 
+
+## Strict / Ohne Blockupdate
+/clone 1252 4 1755 1250 4 1757 1246 4 1755 strict
+
+## Move ohne Überlappung
+/clone 1252 4 1760 1250 4 1762 1246 4 1760 replace move
+
+## Move mit Überlappung
+/clone 1252 4 1770 1249 4 1772 1246 4 1770 replace move
+
+## Force, Einfügen mit Überpappung
+/clone 1252 4 1765 1249 4 1767 1246 4 1765 strict replace -> Fehlermeldung
+/clone 1252 4 1765 1249 4 1767 1246 4 1765 strict replace force -> Geht
+
+## Masked, Kopieren ohne Luft
+/clone 1252 4 1775 1250 4 1777 1246 4 1775 masked
+
+## Filtered, Kopieren der gefilterten Blöcke
+/clone 1252 4 1780 1250 4 1782 1246 4 1780 filtered minecraft:blue_wool
+
+
