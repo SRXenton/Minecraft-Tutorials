@@ -1,0 +1,39 @@
+##
+## Ideen, Gedanken und Ablauf zu Folge: 
+##
+
+- Titel: Minecraft Datapack Tutorial #082 - Actions in Dialog nur mit Notice
+
+## Ziele der Folge:
+
+- Click Event statt Buttons
+- Notice als Quick_action Menü anstatt multi_action
+
+
+
+##
+## ============================================================================================================================================
+##
+
+## Inhalte:
+
+## Schritte
+- Soll Zustand zeigen
+- ERklären dass man auch Notice verwenden kann
+- Umbauen auf Body mit click_event und Atlas/Sprite
+- Entfernen der Actions und umstellen von Multiaction auf Notice
+
+## Neue Datapack Struktur:
+
+# Datapack Strucktur:
+# (+) = Neu
+# (>) = Bearbeiten
+# (-) = Entfernen
+# (*) = Alt/Vorhanden
+* Main
+    * data
+        * character
+            * dialog
+                > quick_action_menu.json
+                
+
